@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+@import 'tailwindcss';
+
+@layer base {
+
+    body {
+        @apply bg-background text-white font-jakarta;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-syne font-bold;
+    }
+
+    button {
+        @apply cursor-pointer;
+    }
+}
+
+@theme {
+    --color-primary: #7E3BED;
+    --color-accent: #C6FF34;
+    --color-background: #000000;
+    --color-white: #FFFFFF;
+
+    /* Colores de superficies */
+
+    --color-surface: #121212;
+    --color-surface-hover: #242424;
+    --color-outline: #242424;
+
+    /* Colores de texto */
+
+    --color-secondary-text: #A1A1AA;
+    --color-on-background: #FFFFFF;
+    --color-on-surface: #FFFFFF;
+    --color-on-primary: #FFFFFF;
+    --color-on-accent: #000000;
+
+    /* Tipografías */
+
+    --font-syne: 'Syne', sans-serif;
+    --font-jakarta: 'Plus Jakarta Sans', sans-serif;
+}
