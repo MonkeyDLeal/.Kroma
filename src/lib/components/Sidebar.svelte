@@ -4,10 +4,10 @@
 
 </script>
 
-<div class="flex px-5 ">
-    <div class="border-r-gray-700 border-r h-screen pr-3 py-5">
-        <div>
-          <img src="{Logo}" alt="" class="h-14">
+<div class="flex max-w-max">
+    <div class="border-r-gray-700 border-r h-screen px-5 pr-5 py-5">
+        <div class="max-w-full">
+          <img src="{Logo}" alt="" class="h-14 w-full">
         </div>
         <div class="pt-7">
             <ul class="text-gray-400 flex flex-col font-semibold">
@@ -19,10 +19,4 @@
             </ul>
         </div>
     </div>
-    <div class="flex px-5 py-5">
-        <div>
-            <h1>Inicio</h1>
-        </div>
-    </div>
-
 </div>
