@@ -18,7 +18,7 @@
       <Sidebar />
     </div>
 
-    <div class="flex flex-col py-2 w-full">
+    <div class="flex flex-col py-2 w-full flex-1 min-w-0">
       
       <div class="flex justify-between items-center border-b-gray-700 border-b pb-2 px-5">
         <div>
@@ -48,13 +48,13 @@
         </div>
       </div>
 
-      <div>
+      <div class="pb-52">
         {@render children()}
       </div>
     </div>
   </div>
 </section>
 
-<section class="sticky bottom-0 bg-outline border-t border-t-gray-700 z-10 py-5 px-5">
+<section class="fixed left-0 bottom-0 bg-outline border-t border-t-gray-700 z-10 py-5 px-5 w-full">
     <MusicPlayer />
 </section>

@@ -43,3 +43,11 @@
     --font-syne: 'Syne', sans-serif;
     --font-jakarta: 'Plus Jakarta Sans', sans-serif;
 }
+
+@utility scrollbar-hidden {
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
