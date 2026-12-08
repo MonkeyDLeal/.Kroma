@@ -51,3 +51,77 @@
         display: none;
     }
 }
+
+    .barra-carga {
+
+        width: 35%;
+        border-radius: 9999px;
+        animation: cargando-pagina 1s ease-in-out infinite;
+
+    }
+
+    @keyframes cargando-pagina {
+
+        0% {
+            transform: translateX(-100%);
+        }
+
+        100% {
+            transform: translateX(300%);
+        }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .barra-carga {
+            width: 100%;
+            animation: none;
+        }
+
+    }
+
+
+  
+    .barra-player {
+        -webkit-appearance: none;
+        appearance: none;
+        border-radius: 9999px;
+        border: none;
+        padding: 0;
+    }
+
+    .barra-player::-webkit-slider-runnable-track {
+        height: 100%;
+        border-radius: 9999px;
+        background: transparent;
+    }
+
+    .barra-player::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--color-accent);
+        border: none;
+    }
+
+    .barra-player::-moz-range-track {
+        height: 100%;
+        border-radius: 9999px;
+        background: transparent;
+    }
+
+    .barra-player::-moz-range-thumb {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--color-accent);
+        border: none;
+    }
+
+    .barra-player:focus-visible {
+        outline: 2px solid var(--color-accent);
+        outline-offset: 4px;
+    }
